@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="AutoTermo.Api/AutoTermo.Api.csproj" />
+  <Project Path="AutoTermo.Tests/AutoTermo.Tests.csproj" />
+</Solution>

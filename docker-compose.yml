@@ -1,0 +1,15 @@
+services:
+  autotermo:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: auto-termo-ti
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./data:/app/data
+    environment:
+      - TZ=America/Sao_Paulo
+      # Opcional: defina o IP fixo do notebook na rede para o QR Code, ex.:
+      # - PUBLIC_BASE_URL=http://192.168.1.50:8080
+    restart: unless-stopped
